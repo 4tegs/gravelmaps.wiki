@@ -10,6 +10,7 @@ There are 2 styles:
 The diagram shows how the maps are created. The following sections will tell you what tools are used and what supporting files are needed to create the map. Some files you will need to download, others you will need to create yourself.
 
 ![Workflow in creating  Garmin map.](./images/workflow.jpg)
+![sss](./images/workflow.jpg)
 
 ### Tools
 The numbers relate to the numbers in the diagram. All links refer to windows programs.
